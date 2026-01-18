@@ -1,0 +1,11 @@
+{
+  "name": "jayapremport",
+  "version": "1.0.2",
+  "type": "module",
+  "bin": {
+    "jayapremport": "./bin/index.js"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0"
+  }
+}
